@@ -4,7 +4,7 @@
 
 **Líder de Arquitectura** - Wilmar Fuquen, liderar y orientar los procesos asociados con la definición, refinamiento, experimentos no funcionales y cumplimiento de las necesidades no funcionales que el negocio exige. 
 
-**Líder de producto **- Guillermo Ferro, velar por la conformidad del sistema desarrollado comparado con las necesidades propuestas por el cliente, velar por una correcta comunicación con el cliente, un adecuado sistema de entregas, un control responsable de cambios en los requerimientos del sistema y satisfacción del cliente con el producto.
+**Líder de producto**- Guillermo Ferro, velar por la conformidad del sistema desarrollado comparado con las necesidades propuestas por el cliente, velar por una correcta comunicación con el cliente, un adecuado sistema de entregas, un control responsable de cambios en los requerimientos del sistema y satisfacción del cliente con el producto.
 
 **Líder de administración de la configuración** - David Jiménez, apoyar los procesos de desarrollo de software mediante la colaboración en la administración de la configuración de las diferentes herramientas tecnológicas.
 
